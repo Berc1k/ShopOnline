@@ -1,0 +1,14 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&display=swap");
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 62.5%;
+  }
+}
+
+:root {
+  --custom-light-brown: #f2e8e8;
+  --custom-dark-brown: #964f52;
+}
